@@ -13,3 +13,7 @@ Image[1].Robot musician
 |-----|----|------|
 |1|DC MOTOR|5|
 |2|SERVO MOTOR|8|
+
+![](https://user-images.githubusercontent.com/47130806/51885229-9f93f180-23b0-11e9-86f0-fd8d3bd544f6.jpg)
+
+local image
